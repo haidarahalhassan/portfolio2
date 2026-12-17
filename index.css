@@ -43,7 +43,7 @@ text-align: center;
     style
 
 p {
-color: dimgray;
+color: rgb(108, 47, 239);
 }
 
 
@@ -59,11 +59,11 @@ color:whitesmoke;
 }
 
 h2 {   
-color:grey
+color:rgb(108, 47, 239);                          
 }
 
 p {
-color: dimgray;
+color: rgb(108, 47, 239);
 }
 img {
 width: 200px;
