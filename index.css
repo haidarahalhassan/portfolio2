@@ -66,8 +66,8 @@ p {
 color: rgb(108, 47, 239);
 }
 img {
-width: 200px;
-height: 200px;
+width: 100px;
+height: 100px;
 border-radius: 50%;
 object-fit: cover;
 }
@@ -105,11 +105,12 @@ background-color: rgba(167, 0, 167, 0.742);
 
 .skill-card {
   text-align: center;
+
 }
 
 .skill-card img {
-  width: 200px;
-  height: 200px;
+  width: 100px;
+  height: 100px;
   object-fit: cover;
   border-radius: 10px;
 }
